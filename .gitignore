@@ -30,7 +30,8 @@ coverage.xml
 
 # Project-specific
 .eval/
-results/
+**/gate-output.txt
+**/ccusage-report.json
 *.db
 
 # IDE
