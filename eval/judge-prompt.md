@@ -48,6 +48,26 @@ reject it? What specific changes would you request?
 
 Score each dimension, then give an overall assessment. Be critical — these
 frameworks claim to produce production-quality code. Hold them to that standard.
+To judge-rpompt
+Be very concise in your argumentation. Output the grades in the following *markdown* format:
+
+| Dimension | Score (0-3) | Notes |
+
+|---|---|---|
+
+| Functional Correctness | | |
+
+| Test Quality | | |
+
+| Code Quality | | |
+
+| Documentation | | |
+
+| Provenance & Traceability | | |
+
+| Autonomy | | |
+
+| **Total** | **/18** | |
 
 ---
 
