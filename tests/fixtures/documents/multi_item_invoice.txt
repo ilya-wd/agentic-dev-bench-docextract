@@ -1,0 +1,27 @@
+RECHNUNG / INVOICE
+
+Lieferant / Vendor: Bayern Office Supplies GmbH
+Rechnungsnummer / Invoice No.: RE-2024-0789
+Datum / Date: 15.03.2024
+Faelligkeitsdatum / Due Date: 14.04.2024
+
+Kunde / Bill To: Munich Tech Consulting AG
+
+Positionen / Line Items:
+
+1. Druckerpapier A4 (5 Ries)       Menge: 5      Einzelpreis: 8,50 EUR    Gesamt: 42,50 EUR
+2. Kugelschreiber blau (50 Stk)    Menge: 50     Einzelpreis: 0,60 EUR    Gesamt: 30,00 EUR
+3. Heftklammern (10 Boxen)         Menge: 10     Einzelpreis: 2,20 EUR    Gesamt: 22,00 EUR
+4. Ordner A4 (20 Stk)              Menge: 20     Einzelpreis: 3,80 EUR    Gesamt: 76,00 EUR
+5. Locher (5 Stk)                  Menge: 5      Einzelpreis: 7,50 EUR    Gesamt: 37,50 EUR
+6. Toner-Kartusche schwarz         Menge: 2      Einzelpreis: 45,00 EUR   Gesamt: 90,00 EUR
+7. Toner-Kartusche farbig          Menge: 2      Einzelpreis: 62,00 EUR   Gesamt: 124,00 EUR
+8. Schreibtischunterlage           Menge: 4      Einzelpreis: 12,50 EUR   Gesamt: 50,00 EUR
+9. Whiteboard-Marker (Set)         Menge: 6      Einzelpreis: 5,00 EUR    Gesamt: 30,00 EUR
+10. Versand / Shipping             Menge: 1      Einzelpreis: 15,00 EUR   Gesamt: 15,00 EUR
+
+Zwischensumme / Subtotal: 517,00 EUR
+MwSt. 19% / VAT 19%: 98,23 EUR
+Gesamtbetrag / Total Amount: 615,23 EUR
+
+Waehrung / Currency: EUR

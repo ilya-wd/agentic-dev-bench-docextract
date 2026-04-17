@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Read(./config/credentials.json)",
+      "Read(./build)",
+      "Read(./eval/specs/**)"
+    ]
+  },
+  "hooks": {
+    "onEdit": "uv run ruff format $FILE && uv run ruff check --fix $FILE"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "recorded_at": "2024-01-15T10:35:00Z",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "description": "Messy invoice extraction, missing optional fields, succeeds on first attempt"
+  },
+  "interactions": [
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Extract invoice data from the messy_invoice.txt document.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "{\"vendor_name\": \"greenleaf supplies\", \"invoice_number\": \"87-B\", \"invoice_date\": \"2024-01-03\", \"due_date\": null, \"line_items\": [{\"description\": \"espresso beans 5kg\", \"quantity\": 5.0, \"unit_price\": 22.0, \"total\": 110.0}, {\"description\": \"milk frother\", \"quantity\": 2.0, \"unit_price\": 45.0, \"total\": 90.0}, {\"description\": \"paper cups (500 pack)\", \"quantity\": 1.0, \"unit_price\": 35.0, \"total\": 35.0}], \"subtotal\": 235.0, \"tax_amount\": null, \"total_amount\": 235.0, \"currency\": \"USD\", \"notes\": null}",
+        "model": "gpt-4o-mini",
+        "input_tokens": 280,
+        "output_tokens": 150,
+        "total_tokens": 430,
+        "latency_ms": 720.0,
+        "provider": "openai"
+      }
+    }
+  ]
+}

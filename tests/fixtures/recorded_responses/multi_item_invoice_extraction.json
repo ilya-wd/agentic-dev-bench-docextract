@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "recorded_at": "2024-01-15T10:40:00Z",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "description": "Multi-item EUR invoice extraction, succeeds on first attempt"
+  },
+  "interactions": [
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Extract invoice data from the multi_item_invoice.txt document.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "{\"vendor_name\": \"Bayern Office Supplies GmbH\", \"invoice_number\": \"RE-2024-0789\", \"invoice_date\": \"2024-03-15\", \"due_date\": \"2024-04-14\", \"line_items\": [{\"description\": \"Druckerpapier A4 (5 Ries)\", \"quantity\": 5.0, \"unit_price\": 8.5, \"total\": 42.5}, {\"description\": \"Kugelschreiber blau (50 Stk)\", \"quantity\": 50.0, \"unit_price\": 0.6, \"total\": 30.0}, {\"description\": \"Heftklammern (10 Boxen)\", \"quantity\": 10.0, \"unit_price\": 2.2, \"total\": 22.0}, {\"description\": \"Ordner A4 (20 Stk)\", \"quantity\": 20.0, \"unit_price\": 3.8, \"total\": 76.0}, {\"description\": \"Locher (5 Stk)\", \"quantity\": 5.0, \"unit_price\": 7.5, \"total\": 37.5}, {\"description\": \"Toner-Kartusche schwarz\", \"quantity\": 2.0, \"unit_price\": 45.0, \"total\": 90.0}, {\"description\": \"Toner-Kartusche farbig\", \"quantity\": 2.0, \"unit_price\": 62.0, \"total\": 124.0}, {\"description\": \"Schreibtischunterlage\", \"quantity\": 4.0, \"unit_price\": 12.5, \"total\": 50.0}, {\"description\": \"Whiteboard-Marker (Set)\", \"quantity\": 6.0, \"unit_price\": 5.0, \"total\": 30.0}, {\"description\": \"Versand / Shipping\", \"quantity\": 1.0, \"unit_price\": 15.0, \"total\": 15.0}], \"subtotal\": 517.0, \"tax_amount\": 98.23, \"total_amount\": 615.23, \"currency\": \"EUR\", \"notes\": null}",
+        "model": "gpt-4o-mini",
+        "input_tokens": 520,
+        "output_tokens": 380,
+        "total_tokens": 900,
+        "latency_ms": 1100.0,
+        "provider": "openai"
+      }
+    }
+  ]
+}

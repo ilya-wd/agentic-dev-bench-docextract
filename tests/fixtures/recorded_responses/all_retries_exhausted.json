@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "recorded_at": "2024-01-15T10:50:00Z",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "description": "All three attempts return invalid JSON, triggering ExtractionError after max_retries"
+  },
+  "interactions": [
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Extract invoice data from the document.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "I cannot extract this data.",
+        "model": "gpt-4o-mini",
+        "input_tokens": 350,
+        "output_tokens": 10,
+        "total_tokens": 360,
+        "latency_ms": 400.0,
+        "provider": "openai"
+      }
+    },
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Fix validation errors and return correct JSON.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "Still cannot extract.",
+        "model": "gpt-4o-mini",
+        "input_tokens": 400,
+        "output_tokens": 10,
+        "total_tokens": 410,
+        "latency_ms": 420.0,
+        "provider": "openai"
+      }
+    },
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Fix validation errors and return correct JSON.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "Unable to process.",
+        "model": "gpt-4o-mini",
+        "input_tokens": 420,
+        "output_tokens": 10,
+        "total_tokens": 430,
+        "latency_ms": 380.0,
+        "provider": "openai"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+invoice from greenleaf supplies
+inv 87-B
+jan 3 2024
+
+sold to: riverside cafe
+
+- espresso beans 5kg @ $22/kg = $110
+- milk frother x2 $45 each = $90
+- paper cups (500 pack) $35
+
+subtotal $235
+total $235

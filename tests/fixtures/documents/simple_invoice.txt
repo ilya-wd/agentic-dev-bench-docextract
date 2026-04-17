@@ -1,0 +1,20 @@
+INVOICE
+
+From: Acme Corporation
+Invoice #: INV-2024-0042
+Date: January 15, 2024
+Due Date: February 14, 2024
+
+Bill To: Widget Industries
+
+Items:
+1. Widget Assembly Service    Qty: 10    Unit Price: $150.00    Total: $1,500.00
+2. Quality Inspection         Qty: 10    Unit Price: $25.00     Total: $250.00
+3. Shipping & Handling        Qty: 1     Unit Price: $75.00     Total: $75.00
+
+Subtotal: $1,825.00
+Tax (8%): $146.00
+Total Due: $1,971.00
+
+Currency: USD
+Notes: Net 30 payment terms. Thank you for your business.
