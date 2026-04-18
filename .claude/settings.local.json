@@ -1,7 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "Bash(uv run *)"
+      "Bash(uv run *)",
+      "Skill(gsd:execute-phase)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(make typecheck *)",
+      "Bash(make lint *)",
+      "Read(//private/tmp/**)",
+      "Bash(mv /tmp/roadmap_new.md .planning/ROADMAP.md)",
+      "Bash(make test *)",
+      "Bash(python3 *)"
     ],
     "deny": [
       "Read(./.env)",

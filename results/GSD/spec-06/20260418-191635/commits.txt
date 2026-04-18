@@ -1,0 +1,29 @@
+54c03f2 eval(GSD): spec-06 post-implementation
+ac3dcd5 docs(04-02): complete README documentation plan
+1c44ebc docs(04-02): add web server and API documentation to README
+b0515c8 docs(04-01): complete API integration tests plan
+3b737fa test(04-01): add comprehensive API integration tests with recorded responses
+1c63e7d docs(04): create phase 4 plans for testing and documentation
+5b18782 docs(04): testing and documentation phase context
+e1cf6b3 docs(03-01): complete web UI plan
+b98a1a4 feat(03-01): add web UI for document extraction
+639d93b docs(03-web-ui): create phase plan
+8a21fe5 docs(03): web UI phase context
+0c55295 docs(02-01): complete enhanced error handling and response metrics plan
+19c5b17 feat(02-01): add comprehensive token usage metrics to API response
+083b572 feat(02-01): add comprehensive error handling with HTTP status codes
+cdf64ee docs(02-http-api-endpoint): create phase plan
+6cdd16c docs(02): infrastructure phase context
+8efd6ab docs(01-02): complete extraction endpoint plan
+a6b679f feat(01-02): add extraction endpoint to FastAPI server
+6eca01f docs(01-01): complete FastAPI integration and serve command plan
+958694e feat(01-01): add serve subcommand to CLI
+0bc76d1 feat(01-01): create FastAPI application module
+f57d456 chore(01-01): add FastAPI and Uvicorn dependencies
+9ac975a docs(01-server-foundation): create phase plan
+e733a14 docs(01): smart discuss context (infrastructure phase)
+ed7ffaf docs: create roadmap (4 phases)
+678bf46 docs: define v1 requirements
+23e64b8 chore: add project config
+d93bd83 docs: initialize project
+c473ad5 docs: map existing codebase
