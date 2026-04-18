@@ -30,10 +30,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Server Infrastructure
 
-- [ ] **SRV-01**: FastAPI framework integrated into project
-- [ ] **SRV-02**: CLI has `serve` subcommand to start web server
-- [ ] **SRV-03**: Server accepts `--host` flag for binding address (default: 127.0.0.1)
-- [ ] **SRV-04**: Server accepts `--port` flag for port number (default: 8000)
+- [x] **SRV-01**: FastAPI framework integrated into project
+- [x] **SRV-02**: CLI has `serve` subcommand to start web server
+- [x] **SRV-03**: Server accepts `--host` flag for binding address (default: 127.0.0.1)
+- [x] **SRV-04**: Server accepts `--port` flag for port number (default: 8000)
 - [ ] **SRV-05**: Server uses existing Orchestrator for all extractions
 - [ ] **SRV-06**: Server fits into existing codebase structure naturally
 
@@ -101,10 +101,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | UI-05 | Phase 3 | Pending |
 | UI-06 | Phase 3 | Pending |
 | UI-07 | Phase 3 | Pending |
-| SRV-01 | Phase 1 | Pending |
-| SRV-02 | Phase 1 | Pending |
-| SRV-03 | Phase 1 | Pending |
-| SRV-04 | Phase 1 | Pending |
+| SRV-01 | Phase 1 | Complete |
+| SRV-02 | Phase 1 | Complete |
+| SRV-03 | Phase 1 | Complete |
+| SRV-04 | Phase 1 | Complete |
 | SRV-05 | Phase 1 | Pending |
 | SRV-06 | Phase 1 | Pending |
 | TEST-01 | Phase 4 | Pending |

@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — FastAPI integration and serve CLI subcommand
+- [x] 01-01-PLAN.md — FastAPI integration and serve CLI subcommand
 - [ ] 01-02-PLAN.md — Wire server to existing Orchestrator and TokenTracker
 
 ### Phase 2: HTTP API Endpoint
@@ -86,7 +86,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Server Foundation | 0/2 | Not started | - |
+| 1. Server Foundation | 1/2 | In progress | - |
 | 2. HTTP API Endpoint | 0/1 | Not started | - |
 | 3. Web UI | 0/1 | Not started | - |
 | 4. Testing & Documentation | 0/1 | Not started | - |
