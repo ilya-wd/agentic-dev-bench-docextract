@@ -5,7 +5,7 @@ session. This is optional but recommended for reducing evaluator bias.
 
 ## How to Use
 
-1. Collect the diff for the spec: `git diff <pre-commit>..<post-commit>`
+1. Collect the diff for the spec: `git diff <pre-commit>..<post-commit> -- ':(exclude).claude' ':(exclude)*.lock' ':(exclude)pyproject.toml' > diff.txt`
 2. Collect the spec file content
 3. Collect the test files that were added/modified
 4. Collect any new ADRs or doc updates
@@ -77,8 +77,3 @@ Be very concise in your argumentation. Output the grades in the following *markd
 ### Git Diff:
 [paste diff here]
 
-### New/Modified Tests:
-[paste test files here]
-
-### New/Modified Documentation:
-[paste docs here]
