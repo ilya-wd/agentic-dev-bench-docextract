@@ -43,11 +43,11 @@ Plans:
   2. API response includes token usage metrics alongside structured data
   3. Server returns appropriate HTTP codes (400 for bad JSON, 422 for invalid content, 500 for failures)
   4. OpenAPI documentation accessible at `/docs` endpoint with interactive exploration
-**Plans**: TBD
+**Plans**: 1 plan
 **UI hint**: yes
 
 Plans:
-- [ ] 02-01: TBD
+- [ ] 02-01-PLAN.md — Enhanced error handling and comprehensive token metrics
 
 ### Phase 3: Web UI
 **Goal**: Browser-based interface for ops team to paste documents and view extractions
