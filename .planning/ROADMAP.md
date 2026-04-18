@@ -47,7 +47,7 @@ Plans:
 **UI hint**: yes
 
 Plans:
-- [ ] 02-01-PLAN.md — Enhanced error handling and comprehensive token metrics
+- [x] 02-01-PLAN.md — Enhanced error handling and comprehensive token metrics
 
 ### Phase 3: Web UI
 **Goal**: Browser-based interface for ops team to paste documents and view extractions
@@ -87,6 +87,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Server Foundation | 2/2 | Complete | 2026-04-18 |
-| 2. HTTP API Endpoint | 0/1 | Not started | - |
+| 2. HTTP API Endpoint | 1/1 | Complete | 2026-04-18 |
 | 3. Web UI | 0/1 | Not started | - |
 | 4. Testing & Documentation | 0/1 | Not started | - |

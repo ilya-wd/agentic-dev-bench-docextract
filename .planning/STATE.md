@@ -5,33 +5,34 @@
 See: .planning/PROJECT.md (updated 2026-04-18)
 
 **Core value:** The extraction pipeline stays exactly as-is — token tracking, retry logic, validation all work the same. The web layer is a thin adapter that exposes existing functionality over HTTP.
-**Current focus:** Phase 1: Server Foundation
+**Current focus:** Phase 2: HTTP API Endpoint
 
 ## Current Position
 
-Phase: 1 of 4 (Server Foundation)
-Plan: 2 of 2 in current phase
+Phase: 2 of 4 (HTTP API Endpoint)
+Plan: 1 of 1 in current phase
 Status: Phase complete
-Last activity: 2026-04-18 — Completed plan 01-02 (Wire extraction endpoint)
+Last activity: 2026-04-18 — Completed plan 02-01 (Enhanced error handling and response metrics)
 
-Progress: [████░░░░░░] 40%
+Progress: [██████░░░░] 60%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 1.5 minutes
-- Total execution time: 0.05 hours
+- Total plans completed: 3
+- Average duration: 1.7 minutes
+- Total execution time: 0.08 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Server Foundation | 2 | 3 min | 1.5 min |
+| 2. HTTP API Endpoint | 1 | 2 min | 2.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (2 min), 01-02 (1 min)
-- Trend: Accelerating
+- Last 5 plans: 01-01 (2 min), 01-02 (1 min), 02-01 (2 min)
+- Trend: Stable
 
 *Updated after each plan completion*
 
@@ -50,6 +51,11 @@ Recent decisions affecting current work:
 - Default port set to 8000 following FastAPI conventions
 - Temporary file bridge pattern chosen to connect HTTP text to file-based pipeline
 - Module-level Orchestrator instance for request efficiency
+- HTTP 400 for empty document text (client error - bad request)
+- HTTP 422 for document read failures and validation errors (unprocessable entity)
+- HTTP 500 for extraction failures with error details (internal server error)
+- Structured error responses with error type and message fields for debugging
+- Added total_latency_ms and source fields to response for complete observability
 
 ### Pending Todos
 
@@ -69,6 +75,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-04-18T17:13:03Z (plan execution)
-Stopped at: Completed 01-02-PLAN.md - Wire extraction endpoint
-Resume file: .planning/phases/01-server-foundation/01-02-SUMMARY.md
+Last session: 2026-04-18T17:27:07Z (plan execution)
+Stopped at: Completed 02-01-PLAN.md - Enhanced error handling and response metrics
+Resume file: .planning/phases/02-http-api-endpoint/02-01-SUMMARY.md

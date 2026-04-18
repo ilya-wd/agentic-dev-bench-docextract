@@ -11,10 +11,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [ ] **API-01**: Server accepts POST requests with document text in JSON body
 - [ ] **API-02**: Server returns extraction result as JSON with structured data
-- [ ] **API-03**: Server includes token usage metrics in API response
-- [ ] **API-04**: Server returns 400 for malformed JSON input
-- [ ] **API-05**: Server returns 422 for invalid document content
-- [ ] **API-06**: Server returns 500 for extraction failures with clear error message
+- [x] **API-03**: Server includes token usage metrics in API response
+- [x] **API-04**: Server returns 400 for malformed JSON input
+- [x] **API-05**: Server returns 422 for invalid document content
+- [x] **API-06**: Server returns 500 for extraction failures with clear error message
 - [ ] **API-07**: Server generates OpenAPI specification at `/docs` endpoint
 - [ ] **API-08**: All API extractions go through existing token tracker
 
@@ -88,10 +88,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 |-------------|-------|--------|
 | API-01 | Phase 2 | Pending |
 | API-02 | Phase 2 | Pending |
-| API-03 | Phase 2 | Pending |
-| API-04 | Phase 2 | Pending |
-| API-05 | Phase 2 | Pending |
-| API-06 | Phase 2 | Pending |
+| API-03 | Phase 2 | Complete |
+| API-04 | Phase 2 | Complete |
+| API-05 | Phase 2 | Complete |
+| API-06 | Phase 2 | Complete |
 | API-07 | Phase 2 | Pending |
 | API-08 | Phase 2 | Pending |
 | UI-01 | Phase 3 | Pending |
