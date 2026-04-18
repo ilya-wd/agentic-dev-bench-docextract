@@ -59,11 +59,11 @@ Plans:
   3. User can toggle to structured field view showing data in readable format
   4. User sees clear error messages when extraction fails
   5. Web page works as self-contained HTML without JavaScript build pipeline
-**Plans**: TBD
+**Plans**: 1 plan
 **UI hint**: yes
 
 Plans:
-- [ ] 03-01: TBD
+- [ ] 03-01-PLAN.md — Self-contained HTML interface with dual-view extraction results
 
 ### Phase 4: Testing & Documentation
 **Goal**: Integration tests validate API behavior and documentation enables adoption
