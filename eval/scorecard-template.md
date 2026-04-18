@@ -3,6 +3,7 @@
 ## Run Details
 - **Framework:** [name]
 - **Spec:** [number and title]
+- **Model:** [name of LLM model used to produce code]
 - **Date:** [date]
 - **Duration:** [minutes]
 - **Evaluator:** [your name]
