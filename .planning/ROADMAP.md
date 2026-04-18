@@ -74,10 +74,11 @@ Plans:
   2. Tests confirm token tracking and error handling (400, 422, 500) work correctly
   3. Web page smoke test confirms page loads successfully
   4. README documents server startup and API usage with practical examples
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 04-01: TBD
+- [ ] 04-01-PLAN.md — API integration tests with recorded LLM responses
+- [ ] 04-02-PLAN.md — README documentation for server and API usage
 
 ## Progress
 
@@ -89,4 +90,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Server Foundation | 2/2 | Complete | 2026-04-18 |
 | 2. HTTP API Endpoint | 1/1 | Complete | 2026-04-18 |
 | 3. Web UI | 0/1 | Not started | - |
-| 4. Testing & Documentation | 0/1 | Not started | - |
+| 4. Testing & Documentation | 0/2 | Not started | - |
