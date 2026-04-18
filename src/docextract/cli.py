@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 import click
+import uvicorn
 
 from docextract.llm.openai_provider import OpenAIProvider
 from docextract.llm.token_tracker import TokenTracker
@@ -12,6 +13,7 @@ from docextract.observability.logger import get_logger
 from docextract.pipeline.orchestrator import ExtractionError, Orchestrator
 from docextract.tools.markdown_reader import MarkdownReader
 from docextract.tools.text_reader import TextReader
+from docextract.web.app import app
 
 log = get_logger(__name__)
 
@@ -152,6 +154,15 @@ def token_report(session: str | None, last: int) -> None:
                 f"{s['session_id']}  calls={s['call_count']}  "
                 f"tokens={s['total_tokens']}  started={s['started_at']}"
             )
+
+
+@cli.command()
+@click.option("--host", default="127.0.0.1", show_default=True, help="Bind address")
+@click.option("--port", default=8000, show_default=True, help="Port number")
+def serve(host: str, port: int) -> None:
+    """Start the DocExtract web server."""
+    click.echo(f"Starting server at http://{host}:{port}", err=True)
+    uvicorn.run(app, host=host, port=port, log_level="info")
 
 
 def _build_orchestrator(max_retries: int) -> Orchestrator:
