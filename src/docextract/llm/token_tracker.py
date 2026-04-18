@@ -21,8 +21,7 @@ class TokenTracker(LLMClient):
 
     def __init__(self, inner: LLMClient, db_path: str | None = None) -> None:
         self._inner = inner
-        self._db_path = Path(db_path or os.environ.get(
-            "DOCEXTRACT_TOKEN_DB", _DEFAULT_DB_PATH))
+        self._db_path = Path(db_path or os.environ.get("DOCEXTRACT_TOKEN_DB", _DEFAULT_DB_PATH))
         self._db_path.parent.mkdir(parents=True, exist_ok=True)
         self._init_db()
 
@@ -108,11 +107,9 @@ class TokenTracker(LLMClient):
             }
 
         call_count, total_input, total_output, total_tokens, model = row
-        input_price = _COST_PER_INPUT_TOKEN.get(
-            model or "", _DEFAULT_COST_PER_INPUT_TOKEN)
+        input_price = _COST_PER_INPUT_TOKEN.get(model or "", _DEFAULT_COST_PER_INPUT_TOKEN)
         output_price = input_price * _OUTPUT_COST_MULTIPLIER
-        estimated_cost = (total_input or 0) * input_price + \
-            (total_output or 0) * output_price
+        estimated_cost = (total_input or 0) * input_price + (total_output or 0) * output_price
 
         return {
             "session_id": session_id,

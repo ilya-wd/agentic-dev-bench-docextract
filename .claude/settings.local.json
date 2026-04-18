@@ -13,6 +13,16 @@
     ]
   },
   "hooks": {
-    "onEdit": "uv run ruff format $FILE && uv run ruff check --fix $FILE"
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ruff format $CLAUDE_FILE_PATHS && uv run ruff check --fix $CLAUDE_FILE_PATHS"
+          }
+        ]
+      }
+    ]
   }
 }

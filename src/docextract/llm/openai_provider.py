@@ -36,8 +36,7 @@ class OpenAIProvider(LLMClient):
 
         usage = response.usage
         if usage is None:
-            raise LLMProviderError(
-                "OpenAI response missing usage data — cannot track tokens")
+            raise LLMProviderError("OpenAI response missing usage data — cannot track tokens")
 
         content = response.choices[0].message.content or ""
 
