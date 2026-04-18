@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "recorded_at": "2026-04-18T17:59:00Z",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "description": "API integration test - simple invoice extraction"
+  },
+  "interactions": [
+    {
+      "request": {
+        "system_prompt": "You are a document data extraction assistant.",
+        "user_prompt": "Extract invoice data from the document.",
+        "kwargs": {}
+      },
+      "response": {
+        "content": "{\"vendor_name\": \"Acme Corporation\", \"invoice_number\": \"INV-2024-0042\", \"invoice_date\": \"2024-01-15\", \"due_date\": \"2024-02-14\", \"line_items\": [{\"description\": \"Widget Assembly Service\", \"quantity\": 10.0, \"unit_price\": 150.0, \"total\": 1500.0}, {\"description\": \"Quality Inspection\", \"quantity\": 10.0, \"unit_price\": 25.0, \"total\": 250.0}, {\"description\": \"Shipping & Handling\", \"quantity\": 1.0, \"unit_price\": 75.0, \"total\": 75.0}], \"subtotal\": 1825.0, \"tax_amount\": 146.0, \"total_amount\": 1971.0, \"currency\": \"USD\", \"notes\": \"Net 30 payment terms. Thank you for your business.\"}",
+        "model": "gpt-4o-mini",
+        "input_tokens": 350,
+        "output_tokens": 200,
+        "total_tokens": 550,
+        "latency_ms": 850.0,
+        "provider": "openai"
+      }
+    }
+  ]
+}

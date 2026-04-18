@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import pytest
+from fastapi.testclient import TestClient
 
 from docextract.llm.base import LLMClient, LLMResponse
 from docextract.llm.token_tracker import TokenTracker
@@ -123,3 +124,16 @@ def exhausted_pipeline(temp_token_db: str) -> Orchestrator:
     recorded = load_recorded_client("all_retries_exhausted")
     tracker = TokenTracker(recorded, db_path=temp_token_db)
     return Orchestrator(client=tracker, readers=_READERS, max_retries=2)
+
+
+@pytest.fixture
+def api_client(temp_token_db: str, monkeypatch: pytest.MonkeyPatch) -> TestClient:
+    """Provide FastAPI test client with mocked orchestrator using recorded responses."""
+    from docextract.web.app import app, orchestrator
+
+    # Replace orchestrator's client with recorded client
+    recorded = load_recorded_client("api_simple_invoice")
+    tracker = TokenTracker(recorded, db_path=temp_token_db)
+    monkeypatch.setattr(orchestrator, "client", tracker)
+
+    return TestClient(app)
