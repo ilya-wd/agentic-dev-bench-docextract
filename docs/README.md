@@ -20,6 +20,117 @@ The experiment itself consists of:
 
 Each framework gets its own branch, starts from the same seed commit, and implements the same spec. Results are then compared
 
+## Using DocExtract
+
+### CLI Usage (Existing)
+
+Extract structured data from a document:
+
+```bash
+docextract extract path/to/invoice.txt
+```
+
+For batch processing:
+
+```bash
+docextract batch path/to/directory/
+```
+
+### Web Server (New)
+
+**Starting the server:**
+
+```bash
+# Start with defaults (localhost:8000)
+docextract serve
+
+# Custom host and port
+docextract serve --host 0.0.0.0 --port 9000
+```
+
+The server provides three interfaces:
+
+1. **Web UI** - Visit `http://127.0.0.1:8000/` in your browser
+   - Paste document text into the textarea
+   - Click "Extract Invoice Data"
+   - View results in JSON or structured format
+   - Toggle between views using the buttons
+
+2. **API Endpoint** - POST to `/extract` for programmatic access
+
+3. **OpenAPI Docs** - Visit `http://127.0.0.1:8000/docs` for interactive API documentation
+
+**API Usage Examples:**
+
+Extract invoice data from text:
+
+```bash
+curl -X POST http://127.0.0.1:8000/extract \
+  -H "Content-Type: application/json" \
+  -d '{"text": "INVOICE\nAcme Corp\nInvoice #: 12345\nTotal: $500.00"}'
+```
+
+Response format:
+
+```json
+{
+  "invoice": {
+    "vendor_name": "Acme Corp",
+    "invoice_number": "12345",
+    "total_amount": 500.0,
+    "currency": "USD",
+    "line_items": []
+  },
+  "session_id": "550e8400-e29b-41d4-a716-446655440000",
+  "attempts": 1,
+  "total_tokens": 450,
+  "total_latency_ms": 1250.5,
+  "source": "/tmp/docextract_xyz.txt"
+}
+```
+
+**Error Responses:**
+
+- **400 Bad Request** - Empty document text
+  ```json
+  {"detail": "Document text cannot be empty"}
+  ```
+
+- **422 Unprocessable Entity** - Invalid document content or validation failure
+  ```json
+  {
+    "detail": {
+      "error": "Validation failed",
+      "message": "Missing required field: total_amount"
+    }
+  }
+  ```
+
+- **500 Internal Server Error** - Extraction failed after retries
+  ```json
+  {
+    "detail": {
+      "error": "Extraction failed",
+      "message": "Max retries exceeded"
+    }
+  }
+  ```
+
+**Health Check:**
+
+```bash
+curl http://127.0.0.1:8000/health
+# {"status": "ok"}
+```
+
+**Interactive API Documentation:**
+
+Visit `http://127.0.0.1:8000/docs` for FastAPI's automatic OpenAPI documentation. This provides:
+- Full API schema exploration
+- Request/response examples
+- Try-it-out functionality to test the API in your browser
+- Model schemas with field descriptions
+
 ## Repository structure
 
 ```
