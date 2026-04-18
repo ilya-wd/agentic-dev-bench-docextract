@@ -8,8 +8,9 @@ from pydantic import BaseModel
 from docextract.llm.openai_provider import OpenAIProvider
 from docextract.llm.token_tracker import TokenTracker
 from docextract.pipeline.orchestrator import ExtractionError, Orchestrator
+from docextract.pipeline.validator import ValidationError
 from docextract.tools.markdown_reader import MarkdownReader
-from docextract.tools.text_reader import TextReader
+from docextract.tools.text_reader import DocumentReadError, TextReader
 
 app = FastAPI(title="DocExtract API", version="0.1.0")
 
@@ -44,6 +45,10 @@ def health_check() -> dict[str, str]:
 @app.post("/extract", response_model=ExtractionResponse)
 def extract_endpoint(request: ExtractionRequest) -> ExtractionResponse:
     """Extract structured data from document text."""
+    # Validate document text is not empty (400 Bad Request)
+    if request.text.strip() == "":
+        raise HTTPException(status_code=400, detail="Document text cannot be empty")
+
     try:
         # Write text to temp file for Orchestrator (it expects file path)
         with tempfile.NamedTemporaryFile(mode="w", suffix=".txt", delete=False) as f:
@@ -60,5 +65,21 @@ def extract_endpoint(request: ExtractionRequest) -> ExtractionResponse:
             )
         finally:
             os.unlink(temp_path)
+    except DocumentReadError as exc:
+        # Invalid document content (422 Unprocessable Entity)
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "Invalid document content", "message": str(exc)},
+        )
+    except ValidationError as exc:
+        # LLM output validation failure (422 Unprocessable Entity)
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "Validation failed", "message": exc.message},
+        )
     except ExtractionError as exc:
-        raise HTTPException(status_code=500, detail=str(exc))
+        # Extraction failure after retries (500 Internal Server Error)
+        raise HTTPException(
+            status_code=500,
+            detail={"error": "Extraction failed", "message": str(exc)},
+        )
