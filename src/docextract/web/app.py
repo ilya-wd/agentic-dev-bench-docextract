@@ -24,6 +24,8 @@ class ExtractionResponse(BaseModel):
     session_id: str
     attempts: int
     total_tokens: int
+    total_latency_ms: float
+    source: str
 
 
 # Build orchestrator with token tracking (matches CLI pattern)
@@ -62,6 +64,8 @@ def extract_endpoint(request: ExtractionRequest) -> ExtractionResponse:
                 session_id=result.session_id,
                 attempts=result.attempts,
                 total_tokens=result.total_tokens,
+                total_latency_ms=result.total_latency_ms,
+                source=result.source,
             )
         finally:
             os.unlink(temp_path)
