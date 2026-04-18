@@ -13,8 +13,8 @@ Transform DocExtract from CLI-only to web-enabled by adding a thin HTTP/UI layer
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Server Foundation** - FastAPI integration and CLI serve subcommand
-- [ ] **Phase 2: HTTP API Endpoint** - JSON API with OpenAPI docs and error handling
-- [ ] **Phase 3: Web UI** - Browser-based extraction interface with dual views
+- [x] **Phase 2: HTTP API Endpoint** - JSON API with OpenAPI docs and error handling
+- [x] **Phase 3: Web UI** - Browser-based extraction interface with dual views
 - [ ] **Phase 4: Testing & Documentation** - Integration tests and usage docs
 
 ## Phase Details
@@ -63,7 +63,7 @@ Plans:
 **UI hint**: yes
 
 Plans:
-- [ ] 03-01-PLAN.md — Self-contained HTML interface with dual-view extraction results
+- [x] 03-01-PLAN.md — Self-contained HTML interface with dual-view extraction results
 
 ### Phase 4: Testing & Documentation
 **Goal**: Integration tests validate API behavior and documentation enables adoption
@@ -77,7 +77,7 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 04-01-PLAN.md — API integration tests with recorded LLM responses
+- [x] 04-01-PLAN.md — API integration tests with recorded LLM responses
 - [ ] 04-02-PLAN.md — README documentation for server and API usage
 
 ## Progress
@@ -89,5 +89,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Server Foundation | 2/2 | Complete | 2026-04-18 |
 | 2. HTTP API Endpoint | 1/1 | Complete | 2026-04-18 |
-| 3. Web UI | 0/1 | Not started | - |
-| 4. Testing & Documentation | 0/2 | Not started | - |
+| 3. Web UI | 1/1 | Complete | 2026-04-18 |
+| 4. Testing & Documentation | 1/2 | In progress | - |

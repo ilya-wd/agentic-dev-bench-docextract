@@ -39,10 +39,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Quality & Documentation
 
-- [ ] **TEST-01**: API endpoint has integration test with recorded LLM response
-- [ ] **TEST-02**: API endpoint test verifies token tracking works
-- [ ] **TEST-03**: API endpoint test verifies error handling (400, 422, 500)
-- [ ] **TEST-04**: Web page has smoke test that page loads successfully
+- [x] **TEST-01**: API endpoint has integration test with recorded LLM response
+- [x] **TEST-02**: API endpoint test verifies token tracking works
+- [x] **TEST-03**: API endpoint test verifies error handling (400, 422, 500)
+- [x] **TEST-04**: Web page has smoke test that page loads successfully
 - [ ] **DOC-01**: README documents how to start the server
 - [ ] **DOC-02**: README documents API endpoint usage with examples
 - [ ] **DOC-03**: OpenAPI docs provide interactive API exploration
@@ -107,10 +107,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SRV-04 | Phase 1 | Complete |
 | SRV-05 | Phase 1 | Complete |
 | SRV-06 | Phase 1 | Complete |
-| TEST-01 | Phase 4 | Pending |
-| TEST-02 | Phase 4 | Pending |
-| TEST-03 | Phase 4 | Pending |
-| TEST-04 | Phase 4 | Pending |
+| TEST-01 | Phase 4 | Complete |
+| TEST-02 | Phase 4 | Complete |
+| TEST-03 | Phase 4 | Complete |
+| TEST-04 | Phase 4 | Complete |
 | DOC-01 | Phase 4 | Pending |
 | DOC-02 | Phase 4 | Pending |
 | DOC-03 | Phase 4 | Pending |
