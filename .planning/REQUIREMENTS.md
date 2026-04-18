@@ -34,8 +34,8 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **SRV-02**: CLI has `serve` subcommand to start web server
 - [x] **SRV-03**: Server accepts `--host` flag for binding address (default: 127.0.0.1)
 - [x] **SRV-04**: Server accepts `--port` flag for port number (default: 8000)
-- [ ] **SRV-05**: Server uses existing Orchestrator for all extractions
-- [ ] **SRV-06**: Server fits into existing codebase structure naturally
+- [x] **SRV-05**: Server uses existing Orchestrator for all extractions
+- [x] **SRV-06**: Server fits into existing codebase structure naturally
 
 ### Quality & Documentation
 
@@ -105,8 +105,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SRV-02 | Phase 1 | Complete |
 | SRV-03 | Phase 1 | Complete |
 | SRV-04 | Phase 1 | Complete |
-| SRV-05 | Phase 1 | Pending |
-| SRV-06 | Phase 1 | Pending |
+| SRV-05 | Phase 1 | Complete |
+| SRV-06 | Phase 1 | Complete |
 | TEST-01 | Phase 4 | Pending |
 | TEST-02 | Phase 4 | Pending |
 | TEST-03 | Phase 4 | Pending |

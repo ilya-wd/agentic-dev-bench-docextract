@@ -12,7 +12,7 @@ Transform DocExtract from CLI-only to web-enabled by adding a thin HTTP/UI layer
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Server Foundation** - FastAPI integration and CLI serve subcommand
+- [x] **Phase 1: Server Foundation** - FastAPI integration and CLI serve subcommand
 - [ ] **Phase 2: HTTP API Endpoint** - JSON API with OpenAPI docs and error handling
 - [ ] **Phase 3: Web UI** - Browser-based extraction interface with dual views
 - [ ] **Phase 4: Testing & Documentation** - Integration tests and usage docs
@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — FastAPI integration and serve CLI subcommand
-- [ ] 01-02-PLAN.md — Wire server to existing Orchestrator and TokenTracker
+- [x] 01-02-PLAN.md — Wire server to existing Orchestrator and TokenTracker
 
 ### Phase 2: HTTP API Endpoint
 **Goal**: Programmatic JSON API for integrations team with full error handling
@@ -86,7 +86,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Server Foundation | 1/2 | In progress | - |
+| 1. Server Foundation | 2/2 | Complete | 2026-04-18 |
 | 2. HTTP API Endpoint | 0/1 | Not started | - |
 | 3. Web UI | 0/1 | Not started | - |
 | 4. Testing & Documentation | 0/1 | Not started | - |
