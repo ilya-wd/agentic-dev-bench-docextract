@@ -5,7 +5,7 @@ session. This is optional but recommended for reducing evaluator bias.
 
 ## How to Use
 
-1. Collect the diff for the spec: `git diff <pre-commit>..<post-commit>`
+1. Collect the diff for the spec: `git diff <pre-commit>..<post-commit> -- ':(exclude).claude' ':(exclude)*.lock' ':(exclude)pyproject.toml' ':(exclude)package.json' > diff.txt`
 2. Collect the spec file content
 3. Collect the test files that were added/modified
 4. Collect any new ADRs or doc updates
