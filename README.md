@@ -1,6 +1,8 @@
-# Spec Framework Evaluation — Evaluating Agentic Development Frameworks
+# Evaluating Agentic Development Frameworks
 
 This repository is an **evaluation platform** for testing and comparing frameworks that facilitate AI-assisted software development. It measures how well different tools, like PAUL, GSD, Spec-Kit, ASDLC, Superpowers, OpenSpec, and others — perform when given real development tasks.
+
+The project used for evaluation is Docextract, a small Python CLI tool that extracts structured data from documents using LLMs.
 
 At the moment, only Claude Code is supported.
 
@@ -8,7 +10,7 @@ The goal is is to see which framework (if any) produces better code, documentati
 
 ## Table of Contents
 
-- [Spec Framework Evaluation — Evaluating Agentic Development Frameworks](#spec-framework-evaluation--evaluating-agentic-development-frameworks)
+- [Evaluating Agentic Development Frameworks](#evaluating-agentic-development-frameworks)
   - [Table of Contents](#table-of-contents)
   - [How the evaluation is done, the short version](#how-the-evaluation-is-done-the-short-version)
   - [Frameworks Under Evaluation](#frameworks-under-evaluation)
@@ -93,7 +95,7 @@ Slash commands + state files + hooks. Similar mechanical structure to GSD, but e
 - **Watch for:** Does in-session execution beat GSD's subagent approach on code quality? Does Unify produce useful artifacts or boilerplate?
 
 ### Spec-Kit
- A Python CLI (specify) + generated markdown + slash commands. Probably the heaviest artifact generator.
+A Python CLI (specify) + generated markdown + slash commands. Probably the heaviest artifact generator.
 
 - GitHub's open-source toolkit; installed via `specify` CLI
 - Four-phase workflow: Constitution → Specification → Plan → Tasks
@@ -103,7 +105,7 @@ Slash commands + state files + hooks. Similar mechanical structure to GSD, but e
 - **Watch for:** Does thoroughness translate to better code, or does ceremony consume tokens that should go to implementation?
 
 ### ASDLC
- An MCP server and/or a downloadable markdown knowledge base. The lightest install footprint but the most conceptual. No slash commands, no generated artifacts, no state tracking. The agent reads the methodology docs and is expected to follow the framework's principles during development.
+An MCP server and/or a downloadable markdown knowledge base. The lightest install footprint but the most conceptual. No slash commands, no generated artifacts, no state tracking. The agent reads the methodology docs and is expected to follow the framework's principles during development.
 
 - Models development as an industrial production line; agents are the "logistic layer"
 - Human as "Instructor-in-the-Cockpit" — defines failure boundaries, injects strategic intent
