@@ -3,10 +3,10 @@
 ## Data Flow
 
 ```
-User / CLI
+User / CLI / HTTP Client
     │
     ▼
-cli.py  ──────────────────────────────────────────────
+cli.py / server (FastAPI)  ────────────────────────────
     │  creates Orchestrator with:                     │
     │    - TokenTracker(OpenAIProvider)               │
     │    - {".txt": TextReader, ".md": MarkdownReader}│
@@ -74,6 +74,21 @@ Three templates in `invoice_extraction.py`:
 - `EXTRACTION_SYSTEM_PROMPT` — system role definition
 - `EXTRACTION_USER_PROMPT_TEMPLATE` — first extraction request (includes schema + document)
 - `RETRY_USER_PROMPT_TEMPLATE` — retry request (includes errors + document)
+
+### `server/`
+
+| File | Purpose |
+|---|---|
+| `__init__.py` | FastAPI app initialization |
+| `config.py` | Server configuration (host, port) |
+| `api.py` | REST API endpoint (`POST /extract`) |
+| `ui.py` | Web UI (self-contained HTML page) |
+
+The server provides two interfaces:
+1. **REST API**: Accepts `{"text": "..."}`, writes to temp file, calls orchestrator, returns JSON
+2. **Web UI**: Single-page HTML interface for manual extraction by non-technical users
+
+Both interfaces use the same extraction pipeline (orchestrator + token tracker) as the CLI.
 
 ### `observability/`
 

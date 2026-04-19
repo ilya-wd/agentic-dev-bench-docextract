@@ -154,6 +154,34 @@ def token_report(session: str | None, last: int) -> None:
             )
 
 
+@cli.command()
+@click.option("--host", default="127.0.0.1", show_default=True, help="Host to bind to")
+@click.option("--port", default=8000, show_default=True, help="Port to bind to")
+def serve(host: str, port: int) -> None:
+    """Start the web server.
+
+    Starts the DocExtract web server, exposing both a REST API and web UI for document extraction.
+
+    The REST API is available at POST /extract
+    Interactive API docs are available at /docs
+    The web UI is available at /
+    """
+    try:
+        import uvicorn
+    except ImportError:
+        click.echo("Error: uvicorn is not installed. Install with: pip install uvicorn", err=True)
+        sys.exit(1)
+
+    from docextract.server import create_app
+
+    click.echo(f"Starting DocExtract server on http://{host}:{port}")
+    click.echo(f"  API docs: http://{host}:{port}/docs")
+    click.echo(f"  Web UI:   http://{host}:{port}/")
+
+    app = create_app()
+    uvicorn.run(app, host=host, port=port, log_level="info")
+
+
 def _build_orchestrator(max_retries: int) -> Orchestrator:
     provider = OpenAIProvider()
     tracker = TokenTracker(provider)
