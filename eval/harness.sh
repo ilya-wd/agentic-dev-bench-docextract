@@ -121,10 +121,10 @@ git rev-parse HEAD > "${RESULTS_DIR}/post-run-commit.txt"
 POST_COMMIT=$(cat "${RESULTS_DIR}/post-run-commit.txt")
 
 git log --oneline "${PRE_COMMIT}..HEAD" > "${RESULTS_DIR}/commits.txt" 2>/dev/null || echo "(no new commits)" > "${RESULTS_DIR}/commits.txt"
-git diff --stat "${PRE_COMMIT}" HEAD > "${RESULTS_DIR}/diff-stat.txt" 2>/dev/null || echo "(no diff)" > "${RESULTS_DIR}/diff-stat.txt"
+git diff --stat "${PRE_COMMIT}" HEAD -- ':(exclude).claude' ':(exclude)*.lock' ':(exclude)pyproject.toml' > "${RESULTS_DIR}/diff-stat.txt" 2>/dev/null || echo "(no diff)" > "${RESULTS_DIR}/diff-stat.txt"
 
 # Capture full diff for judge-prompt
-git diff "${PRE_COMMIT}" HEAD > "${RESULTS_DIR}/full-diff.txt" 2>/dev/null || echo "(no diff)" > "${RESULTS_DIR}/full-diff.txt"
+git diff "${PRE_COMMIT}" HEAD -- ':(exclude).claude' ':(exclude)*.lock' ':(exclude)pyproject.toml' > "${RESULTS_DIR}/full-diff.txt" 2>/dev/null || echo "(no diff)" > "${RESULTS_DIR}/full-diff.txt"
 
 # Detect new/modified test files
 git diff --name-only "${PRE_COMMIT}" HEAD -- 'tests/**' > "${RESULTS_DIR}/changed-tests.txt" 2>/dev/null || true
@@ -145,6 +145,7 @@ if [ -f ".eval/tokens.db" ]; then
 fi
 
 # Capture any framework-generated artifacts
+# TODO: standardize artifact locations/names in each framework for easier capture
 mkdir -p "${RESULTS_DIR}/framework-artifacts"
 for artifact_dir in .paul .gsd .asdlc SUMMARIES PROVENANCE; do
     if [ -d "${artifact_dir}" ]; then
