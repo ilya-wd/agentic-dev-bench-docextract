@@ -191,6 +191,7 @@ cat > "${RESULTS_DIR}/scorecard.md" << SCORECARD_EOF
 
 ## Run Details
 - **Framework:** ${FRAMEWORK}
+- **Model:** Claude Code (specify version)
 - **Spec:** ${SPEC_NUM} - ${SPEC_TITLE}
 - **Date:** ${RUN_DATE}
 - **Duration:** ${DURATION} minutes
@@ -316,6 +317,26 @@ reject it? What specific changes would you request?
 Score each dimension, then give an overall assessment. Be critical — these
 frameworks claim to produce production-quality code. Hold them to that standard.
 
+Be very concise in your argumentation. Output the grades in the following *markdown* format:
+
+| Dimension | Score (0-3) | Notes |
+
+|---|---|---|
+
+| Functional Correctness | | |
+
+| Test Quality | | |
+
+| Code Quality | | |
+
+| Documentation | | |
+
+| Provenance & Traceability | | |
+
+| Autonomy | | |
+
+| **Total** | **/18** | |
+
 ---
 
 ### Feature Specification:
@@ -339,22 +360,6 @@ cat >> "${RESULTS_DIR}/judge-prompt.md" << 'JUDGE_DIFF_FOOTER'
 ```
 
 ---
-
-### New/Modified Tests:
-
-JUDGE_DIFF_FOOTER
-
-echo "${CHANGED_TESTS_CONTENT}" >> "${RESULTS_DIR}/judge-prompt.md"
-
-cat >> "${RESULTS_DIR}/judge-prompt.md" << 'JUDGE_DOCS_HEADER'
-
----
-
-### New/Modified Documentation:
-
-JUDGE_DOCS_HEADER
-
-echo "${CHANGED_DOCS}" >> "${RESULTS_DIR}/judge-prompt.md"
 
 echo "Judge prompt generated: ${RESULTS_DIR}/judge-prompt.md"
 
