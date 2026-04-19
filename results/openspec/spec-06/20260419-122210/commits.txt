@@ -1,0 +1,1 @@
+17716e4 eval(openspec): spec-06 post-implementation

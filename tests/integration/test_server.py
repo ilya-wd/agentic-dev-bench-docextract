@@ -29,7 +29,8 @@ def test_extract_with_valid_input(
     from docextract.pipeline.orchestrator import Orchestrator
     from docextract.tools.text_reader import TextReader
 
-    mock_orchestrator = Orchestrator(client=tracker, readers={".txt": TextReader()}, max_retries=2)
+    mock_orchestrator = Orchestrator(client=tracker, readers={
+                                     ".txt": TextReader()}, max_retries=2)
     # Set the orchestrator directly and reset get_orchestrator
     monkeypatch.setattr(api, "_orchestrator", mock_orchestrator)
     monkeypatch.setattr(api, "get_orchestrator", lambda: api._orchestrator)
@@ -90,7 +91,8 @@ def test_token_tracking_through_api(
     from docextract.pipeline.orchestrator import Orchestrator
     from docextract.tools.text_reader import TextReader
 
-    mock_orchestrator = Orchestrator(client=tracker, readers={".txt": TextReader()}, max_retries=2)
+    mock_orchestrator = Orchestrator(client=tracker, readers={
+                                     ".txt": TextReader()}, max_retries=2)
     monkeypatch.setattr(api, "_orchestrator", mock_orchestrator)
     monkeypatch.setattr(api, "get_orchestrator", lambda: api._orchestrator)
 
@@ -120,7 +122,8 @@ def test_error_response_on_extraction_failure(
     from docextract.pipeline.orchestrator import Orchestrator
     from docextract.tools.text_reader import TextReader
 
-    mock_orchestrator = Orchestrator(client=tracker, readers={".txt": TextReader()}, max_retries=2)
+    mock_orchestrator = Orchestrator(client=tracker, readers={
+                                     ".txt": TextReader()}, max_retries=2)
     monkeypatch.setattr(api, "_orchestrator", mock_orchestrator)
     monkeypatch.setattr(api, "get_orchestrator", lambda: api._orchestrator)
 
